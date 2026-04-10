@@ -23,11 +23,11 @@ void zad2() {
 }
 
 void zad3() {
-    List<String> students = new ArrayList<>();
+    List<Product> products = new ArrayList<>();
 
-    students.add("mietek");
-    students.add("marcin");
-    students.add("kszysztof");
+    products.add(new Product("ajfon pro max", 2000));
+    products.add(new Product("maslo", 3.50));
+    products.add(new Product("paliwo", 5.19));
 
-    System.out.println(students);
+    System.out.println(products);
 }
