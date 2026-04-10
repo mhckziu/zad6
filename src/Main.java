@@ -1,5 +1,9 @@
 void main() {
+    System.out.println("=====================");
     zad1();
+    System.out.println("=====================");
+    zad2();
+    System.out.println("=====================");
 }
 
 void zad1() {
@@ -10,4 +14,8 @@ void zad1() {
     students.add("tomek");
 
     System.out.println(students);
+}
+
+void zad2() {
+    Biblioteka.main();
 }
